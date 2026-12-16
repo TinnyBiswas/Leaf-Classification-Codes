@@ -71,7 +71,7 @@ Leaf-Classification-Codes/
 - **`data-preparation.ipynb`**: Handles BPLD dataset preprocessing, spatial standardization ($224 \times 224 \times 3$), leakage-free Train/Validation/Test splitting (70%/10%/20%), and offline geometric data augmentation on the training set.
 - **`stage-1.ipynb`**: Trains and evaluates the Stage 1 Categorical Gatekeeper (ConvNeXt-Small) for partitioning input leaf images into 3 broad botanical categories (Fruit, Flower, and Medicinal flora).
 - **`stage-2.ipynb`**: Trains and evaluates the Stage 2 Category-Specific Expert models, including the proposed dual-backbone **Hybrid-1 (ConvNeXt-Small + DenseNet201)** architecture for fine-grained species identification within localized sub-spaces.
-- **`flat-vs-hierarchical.ipynb`**: Implements single-stage ("flat") baseline classifiers across five candidate backbones and evaluates quantitative performance gains achieved by hierarchical decision-boundary decomposition.
+- **`flat-classification.ipynb`**: Implements single-stage ("flat") baseline classifiers across five candidate backbones and evaluates quantitative performance gains achieved by hierarchical decision-boundary decomposition.
 - **`LICENSE`**: Contains the MIT License terms governing open-source use, modification, and distribution of the codebase.
 - **`README.md`**: Provides a comprehensive project overview, repository structure, technical specifications, and setup guidelines.
 
@@ -118,8 +118,8 @@ cd Leaf-Classification-Codes
 Install the primary packages:
 
 ```bash
-python -m pip install tensorflow streamlit
-```
+python -m pip install tensorflow streamlit pillow pillow numpy opencv-python
+``` 
 
 Install any additional dependencies required by `app.py`, including those used for image processing, Grad-CAM, and Google Gemini API integration.
 
@@ -177,7 +177,7 @@ The proposed framework follows a hierarchical classification strategy consisting
 
 ### Stage 1: Major Group Classification
 
-The first stage classifies an input image into one of five major botanical groups:
+The first stage classifies an input image into one of three major botanical groups:
 
 - Fruit
 - Flower
@@ -187,7 +187,7 @@ The predicted group determines which specialized classifier processes the image 
 
 ### Stage 2: Fine-Grained Species Classification
 
-Each botanical group has a dedicated expert classifier trained to distinguish its three target species.
+Each botanical group has a dedicated expert classifier trained to distinguish its six target species.
 
 This hierarchical design reduces the number of candidate species considered by the second-stage classifier and allows specialized models to focus on the visual characteristics of their respective groups.
 
