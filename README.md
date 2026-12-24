@@ -3,7 +3,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.12%2B-FF6F00.svg)](https://www.tensorflow.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.25%2B-FF4B4B.svg)](https://streamlit.io/)
-[![Dataset DOI](https://img.shields.io/badge/Dataset-10.5281%2Fzenodo.18772107-blue.svg)](https://doi.org/10.5281/zenodo.18772107)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Official code repository for the research manuscript:**
@@ -16,7 +15,7 @@ _Hierarchical Deep Learning for Fine-Grained Image Recognition: A Coarse-to-Fine
 
 Accurate plant species classification is a critical component of agricultural monitoring, biodiversity conservation, and botanical research. However, fine-grained visual recognition of morphologically overlapping leaf species presents severe challenges for conventional single-stage classification models due to non-linear decision boundary complexity and optimization gradient dilution.
 
-This repository contains the official codebase for a research study proposing a **Two-Stage Coarse-to-Fine Hierarchical Deep Learning Framework** evaluated on the newly curated **Bangladeshi Plant Leaf Dataset (BPLD)**, comprising 7,200 high-resolution images across 18 native species divided into 3 major botanical categories.
+This repository contains the official codebase for a research study proposing a **Two-Stage Coarse-to-Fine Hierarchical Deep Learning Framework** evaluated on a newly curated plant leaf dataset**, comprising 7,200 high-resolution images across 18 native species divided into 3 major botanical categories.
 
 The proposed architecture factorizes the global decision space into a structured multi-stage routing pipeline:
 
@@ -81,7 +80,7 @@ Leaf-Classification-Codes/
 
 The framework uses a dataset of 7,200 leaf images representing 18 target species across three major botanical groups.
 
-**Dataset DOI:** [10.5281/zenodo.18772107](https://doi.org/10.5281/zenodo.18772107)
+**Dataset Access:** [Anonymized Zenodo Preview Link](https://zenodo.org/records/25573386?preview=1&amp;token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6Ijg2NDVkNTEwLTEwY2EtNDQzNS1iNDg2LWVlMTBlNjlmMDFhYSIsImRhdGEiOnt9LCJyYW5kb20iOiJlNTE1NWVmYTlkMDhiMGExZTYxZjhiZDNmZWNmODYwZCJ9.ibo78n8c8db5BrQfmP0LiaQIyuJmuDYE47RuXdLFdGRaZCwUVQ-ZDrdC3xRbISzr7I5e6nGRnoXMp9PErBSGvg)
 
 ### Taxonomic Distribution
 
@@ -227,7 +226,7 @@ This repository contains the codebase associated with the research manuscript.
 
 Formal publication information, including the paper DOI, volume, issue, and page numbers, will be added following publication.
 
-For access to the dataset used in the study, visit the [associated Zenodo record](https://doi.org/10.5281/zenodo.18772107).
+For access to the dataset used in the study, visit the [associated Zenodo record](https://doi.org/10.5281/zenodo.25573386).
 
 ---
 
